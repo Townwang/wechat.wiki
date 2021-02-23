@@ -1,7 +1,7 @@
 ### 找到位置
 
 用电脑打开微信公众号,找到历史消息页面,如图:
-![](https://sm.ms/image/YReQgIcOvmX5rji)
+![sss](https://sm.ms/image/YReQgIcOvmX5rji)
 
 ### 复制Url
 如图:
